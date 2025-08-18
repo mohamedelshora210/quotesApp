@@ -1,0 +1,144 @@
+:root
+{
+    --font-header : Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    --font-body : 'Times New Roman', Times, serif;
+}
+
+#quotes
+{
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,.75) , rgba(0,0,0,.75)) , url(../images/pexels-polina-kovaleva-6185624.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: var(--font-body);
+}
+.fs-80
+{
+    font-size: 80px;
+}
+.fs-35
+{
+    font-size: 35px;
+}
+h1
+{
+    font-family: var(--font-header);
+    background: linear-gradient(to right , #1e9f63 40% ,  white 70%) ;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+}
+.scale
+{
+   animation: scale .3s ;
+}
+h2#headThree
+{
+        background: linear-gradient(to right , #2ec880 70% ,  white  90%) ;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.btn-success
+{
+    transition: all .5s;
+}
+.btn-success:hover 
+{
+    background-color: wheat;
+    color: black;
+    box-shadow: 0px 0px 5px 1px #1e9f63;
+    transform: translate(2px , 2px);
+
+}
+.btn-success:hover i
+{
+    animation : shake .5s infinite;
+    
+}
+
+.btn-check:checked+.btn, .btn.active, .btn.show, .btn:first-child:active, :not(.btn-check)+.btn:active
+{
+    background-color: wheat;
+    color: black;
+}
+img 
+{
+    display: none;
+}
+.shadow
+{
+    filter: drop-shadow(0px 0px 2px #1e9f63);
+    animation: scale2 .5s;
+}
+@keyframes scale2 {
+     0%
+    {
+        transform: scale(1);
+    }
+    25%
+    {
+        transform: scale(.8);
+    }
+    50%
+    {
+        transform: scale(1.2);
+    }
+    75%
+    {
+        transform: scale(.8);
+    }
+    100%
+    {
+        transform: scale(1);
+    }
+}
+@keyframes scale {
+    0%
+    {
+        transform: translateY(-16px) scale(.6);
+    }
+    25%
+    {
+        transform: translateY(-12px) scale(.7);
+    }
+    50%
+    {
+        transform: translateY(-8px) scale(.8);
+    }
+    75%
+    {
+        transform: translateY(-4px) scale(.9);
+    }
+    100%
+    {
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes shake 
+{
+    0%
+    {
+        transform: rotate(0);
+    }
+     25%
+    {
+        transform: rotate(-10deg);
+    }
+     50%
+    {
+        transform: rotate(10deg);
+    }
+     75%
+    {
+        transform: rotate(-10deg);
+    }
+     100%
+    {
+        transform: rotate(0);
+    }
+}
